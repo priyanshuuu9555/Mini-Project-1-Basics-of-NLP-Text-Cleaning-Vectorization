@@ -1,3 +1,7 @@
+# 📌 Mini Project 1: Basics of NLP – Text Cleaning & Vectorization
+
+## 📖 Overview  
+This project demonstrates how to **clean raw text data**, transform it into numerical features using **Bag of Words (BoW), TF-IDF, and N-Gram models**, and build machine learning models for **sentiment classification** (Positive, Negative, Neutral).  
 
 ---
 
