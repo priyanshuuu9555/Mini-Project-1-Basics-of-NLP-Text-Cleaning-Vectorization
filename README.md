@@ -26,16 +26,6 @@
   - `nltk` → Text preprocessing (stopwords, stemming)  
   - `scikit-learn` → Vectorization & ML models  
   - `matplotlib`, `seaborn` → Visualization  
-
----
-
-## 🚀 How to Run  
-
-### ▶️ Run in Google Colab  
-Click the badge below to open and run the notebook directly in Colab:  
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/priyanshuuu9555/Mini-Project-1-Basics-of-NLP-Text-Cleaning-Vectorization/blob/main/miniproject1.ipynb)
-
 ---
 
 📈 Results
